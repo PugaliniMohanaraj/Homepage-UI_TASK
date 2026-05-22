@@ -607,7 +607,9 @@ a {
   font-weight: 600;
   margin-bottom: 18px;
 }
-
+.blog-card .meta .meta-text{
+  color: #000;
+}
 .blog-card p {
   color: #444;
   font-size: 14px;
