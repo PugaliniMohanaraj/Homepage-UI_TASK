@@ -638,53 +638,70 @@ a {
 
 /* Newsletter */
 .newsletter {
-  padding: 90px 20px;
+  padding: 110px 20px 120px;
   text-align: center;
   background: #fff;
 }
 
 .newsletter h2 {
-  font-family: "Playfair Display", serif;
-  font-size: 38px;
-  font-weight: 600;
-  margin-bottom: 55px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 42px;
+  font-weight: 500;
+  color: #222;
+  margin: 0 0 65px;
+  letter-spacing: -0.01em;
 }
 
 .newsletter-form {
-  max-width: 560px;
+  max-width: 700px;
   margin: 0 auto;
   display: flex;
   align-items: center;
-  border-bottom: 1px solid #333;
+  gap: 14px;
+  border-bottom: 1px solid #222;
+  padding-bottom: 12px;
 }
 
-.input-group {
+.newsletter-form i {
+  color: #888;
+  font-size: 17px;
+  flex-shrink: 0;
+}
+
+.newsletter-form input {
   flex: 1;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.input-group i {
-  color: #777;
-  font-size: 18px;
-}
-
-.input-group input {
-  width: 100%;
+  min-width: 0;
   border: none;
   outline: none;
-  padding: 12px 0;
-  font-size: 13px;
+  background: transparent;
+  padding: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  color: #222;
+}
+
+.newsletter-form input::placeholder {
+  color: #b0b0b0;
+  font-weight: 300;
 }
 
 .newsletter-form button {
   border: none;
   background: transparent;
   text-transform: uppercase;
+  font-family: "Poppins", Arial, sans-serif;
   font-size: 12px;
   font-weight: 700;
-  color: #555;
+  color: #666;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  flex-shrink: 0;
+  padding: 0;
+}
+
+.newsletter-form button:hover {
+  color: #222;
 }
 
 /* Footer */
@@ -920,12 +937,22 @@ a {
     height: 200px;
   }
 
+  .newsletter {
+    padding: 80px 20px 90px;
+  }
+
   .newsletter h2 {
     font-size: 32px;
+    margin-bottom: 45px;
   }
 
   .newsletter-form {
     max-width: 100%;
+    gap: 10px;
+  }
+
+  .newsletter-form button {
+    font-size: 11px;
   }
 
   .footer-main {
